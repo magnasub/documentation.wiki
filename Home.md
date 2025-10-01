@@ -1,4 +1,6 @@
-# goal of the project
+# Overview of the project
+
+In short:
 
 The project aims at creating an innovative open source underwater exploration vehicle with an fpv mindset.
 
