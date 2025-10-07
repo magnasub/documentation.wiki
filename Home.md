@@ -35,4 +35,42 @@ Its automatic operations should cover:
 
 
 # Global architecture
-
+```mermaid
+graph TB
+    Battery[Battery Module]
+    Compute[Computing Module]
+    Pilot[Pilot Module]
+    Camera[Camera Module]
+    Comm[Communication Module]
+    M1[Motor 1]
+    M2[Motor 2]
+    M3[Motor 3]
+    M4[Motor 4]
+    
+    Battery -->|Power| Compute
+    Battery -->|Power| Camera
+    Battery -->|Power| Comm
+    Battery -->|Power| M1
+    Battery -->|Power| M2
+    Battery -->|Power| M3
+    Battery -->|Power| M4
+    
+    Pilot -->|Commands| Compute
+    Camera -->|Images| Compute
+    Comm <-->|Data| Compute
+    
+    Compute -->|Control| M1
+    Compute -->|Control| M2
+    Compute -->|Control| M3
+    Compute -->|Control| M4
+    
+    style Battery fill:#37474f,stroke:#263238,color:#fff
+    style Compute fill:#455a64,stroke:#37474f,color:#fff
+    style Pilot fill:#546e7a,stroke:#455a64,color:#fff
+    style Camera fill:#607d8b,stroke:#546e7a,color:#fff
+    style Comm fill:#78909c,stroke:#607d8b,color:#fff
+    style M1 fill:#90a4ae,stroke:#78909c,color:#263238
+    style M2 fill:#90a4ae,stroke:#78909c,color:#263238
+    style M3 fill:#90a4ae,stroke:#78909c,color:#263238
+    style M4 fill:#90a4ae,stroke:#78909c,color:#263238
+```
