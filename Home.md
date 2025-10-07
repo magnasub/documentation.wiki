@@ -34,7 +34,7 @@ Its automatic operations should cover:
 7. Automatic stop on shock detection
 
 
-# Global architecture
+# Vehicle architecture
 ```mermaid
 graph TB
     Battery[Battery Module]
